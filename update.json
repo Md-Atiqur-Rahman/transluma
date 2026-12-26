@@ -1,7 +1,7 @@
 {
  "v": 1,
- "version": "0.1.235",
- "built": "2026-12-26T17:48:26.610Z",
+ "version": "0.1.237",
+ "built": "2026-12-26T18:03:39.946Z",
  "files": [
   {
    "path": "assets/sidepanel-CgZI-ODS.css",
@@ -41,7 +41,7 @@
   },
   {
    "path": "manifest.json",
-   "sha256": "27d3ffcc7499abfa37cd89032d39d235eaf610d084e5a30b476b4255fdace79e"
+   "sha256": "f578bafa6e20e7cedde909bde0c8f5fae9a22b3854600167a5ff8515a2314000"
   },
   {
    "path": "sidepanel.html",
