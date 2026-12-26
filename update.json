@@ -1,7 +1,7 @@
 {
  "v": 1,
- "version": "0.1.257",
- "built": "2026-12-26T20:23:05.697Z",
+ "version": "0.1.259",
+ "built": "2026-12-26T21:01:28.406Z",
  "files": [
   {
    "path": "assets/noto-sans-bengali-bengali-wght-normal-ClmTIVcr.woff2",
@@ -16,16 +16,16 @@
    "sha256": "c3d28e415a65f0111b8450ec71ee2873b772c9f308b434c6238e6c5475399f70"
   },
   {
-   "path": "assets/sidepanel-xorFfGbu.css",
-   "sha256": "ae6127162599e61c8b29fbedc0b416c5012814615973c9381d65279dce07ed40"
+   "path": "assets/sidepanel-BGjl3leH.css",
+   "sha256": "efd264d30fea5245e8b0cb51b9a065e92dc755d5c64548eed9bcc0050c69154f"
   },
   {
    "path": "background.js",
    "sha256": "9905b0ffa9fd17026ff6eeccf7fe9dc86eabb0085841b37f957ba70d33f11776"
   },
   {
-   "path": "chunks/sidepanel-BBZ-by37.js",
-   "sha256": "3d894d5d7984fdd33b0e196ae360bb20d0964109b4dafd8c550ce50ca01cc75d"
+   "path": "chunks/sidepanel-DjQMdw8g.js",
+   "sha256": "3991d7ea311ef4c1de11ac70d11890aeb3dc361c0514c16764c433fe22081023"
   },
   {
    "path": "content-scripts/meet.js",
@@ -61,11 +61,11 @@
   },
   {
    "path": "manifest.json",
-   "sha256": "33f8fa78885f1f210427d0e929cd1b7e05fcabd592a4f12a77948ca9509d0c7f"
+   "sha256": "cba58f262099b9ec0c1de6bba46b090f05da0c9e292bc33de8a375caf713b8d8"
   },
   {
    "path": "sidepanel.html",
-   "sha256": "4fd5e1e429eb750819a2cfb1f604ffe492c6a89befe0197340389d34f07f8a16"
+   "sha256": "32817a5246034f5d9b950f1052e717c4ee4c14d2d938e33920742beb1ff79982"
   }
  ]
 }
