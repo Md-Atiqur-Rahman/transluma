@@ -10,4 +10,4 @@ The built version of a personal Chrome extension: live Bangla translations of Go
 
 ## Update
 
-TRANSLUMA → Settings → Update → **Update now**. The first time, Chrome asks for the folder: select the same `extension` folder and allow the changes. Your words, meetings and settings stay.
+TRANSLUMA → Settings → Sync → **Update now**. The first time, Chrome asks for the folder: select the same `extension` folder and allow the changes. Your words, meetings and settings stay.
