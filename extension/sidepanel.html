@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TRANSLUMA</title>
+    <script type="module" crossorigin src="/chunks/sidepanel-CUU5MU2q.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/sidepanel-CgZI-ODS.css">
+  </head>
+  <body>
+    <!-- The left nav (games spec §3), the same in the Side Panel, the Meet popup and the full page. -->
+    <aside id="nav"></aside>
+    <main id="view">
+      <!-- Side Panel and Meet popup only. -->
+      <header id="topbar"><button id="open-full" title="Open the full page in a new tab and close this">⤢ Open TRANSLUMA</button></header>
+      <section id="tab-live" class="tab active">
+        <div class="live-head">
+          <button id="catchup-btn" class="catchup-pill" title="Alt+B">⏪ What was just said?</button>
+          <div id="live-switch"></div>
+        </div>
+        <div id="status"></div>
+        <!-- Catch-up is the first part, live the second; side by side when wide, stacked when narrow. -->
+        <div id="live-split" class="live-split">
+          <div id="catchup-card"></div>
+          <div id="live-scroll" class="scroll"></div>
+        </div>
+      </section>
+      <section id="tab-history" class="tab scroll"></section>
+      <section id="tab-list" class="tab scroll"></section>
+      <section id="tab-games" class="tab scroll gm"></section>
+      <section id="tab-match" class="tab mt"></section>
+      <section id="tab-speed" class="tab sp"></section>
+      <section id="tab-partners" class="tab sp"></section>
+      <section id="tab-practice" class="tab sp"></section>
+      <section id="tab-settings" class="tab scroll"></section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "version": "0.1.235",
+ "built": "2026-12-26T17:48:26.610Z",
+ "files": [
+  {
+   "path": "assets/sidepanel-CgZI-ODS.css",
+   "sha256": "7202cc2607e44c067e76def7de8c9227fa8050788ac5919fafa62ccec226b03d"
+  },
+  {
+   "path": "background.js",
+   "sha256": "4560136584f6952bc5d2906af27ca9d6a8e3b0f7921a8c171a75a862bb234415"
+  },
+  {
+   "path": "chunks/sidepanel-CUU5MU2q.js",
+   "sha256": "0ca20bbe08e46a29091488a73c4e69f0e887fe61629cd51760f60c62fda3d76f"
+  },
+  {
+   "path": "content-scripts/meet.js",
+   "sha256": "479d935dd249f305cf5647fc08302658175bdc8817749e72a8ddb3c5dddb8490"
+  },
+  {
+   "path": "content-scripts/selection.js",
+   "sha256": "d47b125490d68898c36580d43ccd9b0a9e3a0fa0334daef0f18b6cbeb66c36e2"
+  },
+  {
+   "path": "icon/128.png",
+   "sha256": "64ce3ece77a8feb57852022175da227244c6e8f5f2e81489863171ae60b6aed5"
+  },
+  {
+   "path": "icon/16.png",
+   "sha256": "b3e38de54d62e6a657929bc38d1d391750e68bf9471621138940ea2db2b1c106"
+  },
+  {
+   "path": "icon/32.png",
+   "sha256": "3f4a515e8c939d2b9fd58bee93593bca4024a7f3125d3c215927688455437274"
+  },
+  {
+   "path": "icon/48.png",
+   "sha256": "7b4bbfdf3ef508e626558a35f289b91df5c722cbf6b319475c69faab9c8e1d02"
+  },
+  {
+   "path": "manifest.json",
+   "sha256": "27d3ffcc7499abfa37cd89032d39d235eaf610d084e5a30b476b4255fdace79e"
+  },
+  {
+   "path": "sidepanel.html",
+   "sha256": "0cf15ec2ef27031f420a8471c0e8bc370d935028315e38c2e77c6e7a689469f2"
+  }
+ ]
+}
