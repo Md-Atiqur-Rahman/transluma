@@ -4,18 +4,20 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>TRANSLUMA</title>
-    <script type="module" crossorigin src="/chunks/sidepanel-DjQMdw8g.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/sidepanel-BGjl3leH.css">
+    <script type="module" crossorigin src="/chunks/sidepanel-CioYJ7gh.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/sidepanel-aUqjSB7M.css">
   </head>
   <body>
-    <!-- The left nav (games spec §3), the same in the Side Panel, the Meet popup and the full page. -->
+    <!-- The full page only. -->
     <aside id="nav"></aside>
     <main id="view">
-      <!-- Side Panel and Meet popup only. -->
-      <header id="topbar"><button id="open-full" title="Open the full page in a new tab and close this">⤢ Open TRANSLUMA</button></header>
-      <section id="tab-live" class="tab active">
+      <!-- Side Panel and Meet popup only (short-panel spec): the top and the tabs, Home, and the links at the foot. -->
+      <header id="sh-top"></header>
+      <nav id="sh-tabs" aria-label="Live or Home" hidden></nav>
+      <section id="tab-home" class="tab scroll"></section>
+      <section id="tab-live" class="tab">
         <div class="live-head">
-          <button id="catchup-btn" class="catchup-pill" title="Alt+B">⏪ What was just said?</button>
+          <button id="catchup-btn" class="catchup-pill" title="Alt+B">What was just said? <kbd>Alt+B</kbd></button>
           <div id="live-switch"></div>
         </div>
         <div id="status"></div>
@@ -33,6 +35,7 @@
       <section id="tab-partners" class="tab sp"></section>
       <section id="tab-practice" class="tab sp"></section>
       <section id="tab-settings" class="tab scroll"></section>
+      <nav id="sh-foot" aria-label="Full page"></nav>
     </main>
   </body>
 </html>
