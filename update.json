@@ -1,19 +1,31 @@
 {
  "v": 1,
- "version": "0.1.241",
- "built": "2026-12-26T18:42:56.282Z",
+ "version": "0.1.245",
+ "built": "2026-12-26T19:08:46.184Z",
  "files": [
   {
-   "path": "assets/sidepanel-BMJEDLZv.css",
-   "sha256": "d82eb94be7ee8dd678f1a6b651c56422056fc8ca751c86e6a80e238da68992b5"
+   "path": "assets/noto-sans-bengali-bengali-wght-normal-ClmTIVcr.woff2",
+   "sha256": "200b6a00be9889cae786ea0c2514aa26ce53e240fd258baa241aed2b88330716"
+  },
+  {
+   "path": "assets/schibsted-grotesk-latin-ext-wght-normal-CL5Yooja.woff2",
+   "sha256": "d723c38d7a6bb50c802f2427a1f265a30cdec6d44a27626be2cf800207e35c2d"
+  },
+  {
+   "path": "assets/schibsted-grotesk-latin-wght-normal-BoFPnx41.woff2",
+   "sha256": "c3d28e415a65f0111b8450ec71ee2873b772c9f308b434c6238e6c5475399f70"
+  },
+  {
+   "path": "assets/sidepanel-DD2O0yTN.css",
+   "sha256": "cef6b9fd0f71db2ac229c7c19d49e555820cc8e4af15c77ca4b6546b6883dd89"
   },
   {
    "path": "background.js",
    "sha256": "4560136584f6952bc5d2906af27ca9d6a8e3b0f7921a8c171a75a862bb234415"
   },
   {
-   "path": "chunks/sidepanel-BTFG56bb.js",
-   "sha256": "ccd5f4120f70ecee0bc2ad656eaceb6aed305c32071f5867d57827e23133b9f7"
+   "path": "chunks/sidepanel-DdoM0UL7.js",
+   "sha256": "05409733a1fadd6d10f9925800f7e8ed34635203b2156f59188e28bfe8239aac"
   },
   {
    "path": "content-scripts/meet.js",
@@ -21,7 +33,7 @@
   },
   {
    "path": "content-scripts/selection.js",
-   "sha256": "d47b125490d68898c36580d43ccd9b0a9e3a0fa0334daef0f18b6cbeb66c36e2"
+   "sha256": "a3fe597b409dc1695c0438a40f001d29dca72e496e1b00dde434e5f017cf5a52"
   },
   {
    "path": "icon/128.png",
@@ -40,12 +52,20 @@
    "sha256": "7b4bbfdf3ef508e626558a35f289b91df5c722cbf6b319475c69faab9c8e1d02"
   },
   {
+   "path": "licenses/NotoSansBengali-OFL.txt",
+   "sha256": "754f0e221aa7d5a915489f3bf1f20fe53ddc35ab2834a4d91656d78f9622de70"
+  },
+  {
+   "path": "licenses/SchibstedGrotesk-OFL.txt",
+   "sha256": "3b4f3063b6ac7c1e403e2c4a5e8ef3a58190ff83ed7b15af66511858699139ce"
+  },
+  {
    "path": "manifest.json",
-   "sha256": "c4851e6719456f52b128009eaf6e0573d55ba6459ba158d1945a4811d734cea7"
+   "sha256": "69ab799fb62882789d4cd1d170a5f662499873effe03fe350a226ae2b3d24581"
   },
   {
    "path": "sidepanel.html",
-   "sha256": "53051403c9f9dc4a74ddfc6df63e58d19357f44d6ca6fc9914e04a750e3e2f5d"
+   "sha256": "697abe8743f0fe1b29136113b557133d5ee24c9459fe809591c3a381137c88ce"
   }
  ]
 }
