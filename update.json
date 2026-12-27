@@ -1,7 +1,7 @@
 {
  "v": 1,
- "version": "0.1.287",
- "built": "2026-12-27T07:10:09.044Z",
+ "version": "0.1.289",
+ "built": "2026-12-27T07:21:22.597Z",
  "files": [
   {
    "path": "assets/noto-sans-bengali-bengali-wght-normal-ClmTIVcr.woff2",
@@ -29,7 +29,7 @@
   },
   {
    "path": "content-scripts/meet.js",
-   "sha256": "8ff41e18afc253a4dee58464c92abe48822785023cb39cf4d5a91b67fbe44a7b"
+   "sha256": "f15dbde4588204ee996cfa914221dd2c6a2e8af8c90067052434adf0d05dd1f1"
   },
   {
    "path": "content-scripts/selection.js",
@@ -73,7 +73,7 @@
   },
   {
    "path": "manifest.json",
-   "sha256": "66e5197fb51dce0bf1628319dd6d03fa94271b0593a10999d558d908ff04e0bb"
+   "sha256": "7363fada205658f22b12e8ca1f4c096fab0d49d0a9d1bbf08768ec012672cf67"
   },
   {
    "path": "sidepanel.html",
