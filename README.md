@@ -1,4 +1,4 @@
-# TRANSLUMA
+# Trans-Luma
 
 The built version of a personal Chrome extension: live Bangla translations of Google Meet captions, and of selected text on any page. This repo only holds the builds that the extension's **Update** button downloads.
 
@@ -10,4 +10,4 @@ The built version of a personal Chrome extension: live Bangla translations of Go
 
 ## Update
 
-TRANSLUMA → Settings → Sync → **Update now**. The first time, Chrome asks for the folder: select the same `extension` folder and allow the changes. Your words, meetings and settings stay.
+Trans-Luma → Settings → Sync → **Update now**. The first time, Chrome asks for the folder: select the same `extension` folder and allow the changes. Your words, meetings and settings stay.
