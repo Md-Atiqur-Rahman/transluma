@@ -1,11 +1,19 @@
 {
  "v": 1,
- "version": "0.1.345",
- "built": "2026-12-28T07:24:20.350Z",
+ "version": "0.1.350",
+ "built": "2026-12-28T08:43:27.249Z",
  "files": [
+  {
+   "path": "assets/know-Cv005Sln.mp3",
+   "sha256": "7a2308be08c9d99330f2905243201a11064465be3b0d07fe1a22aa9724ff68c6"
+  },
   {
    "path": "assets/noto-sans-bengali-bengali-wght-normal-ClmTIVcr.woff2",
    "sha256": "200b6a00be9889cae786ea0c2514aa26ce53e240fd258baa241aed2b88330716"
+  },
+  {
+   "path": "assets/notyet-C2qOtNS9.mp3",
+   "sha256": "75ecc604ba23164d68ca01a9239caa3c761e777491f531bd3a8fadf245ca85a2"
   },
   {
    "path": "assets/schibsted-grotesk-latin-ext-wght-normal-CL5Yooja.woff2",
@@ -16,24 +24,24 @@
    "sha256": "c3d28e415a65f0111b8450ec71ee2873b772c9f308b434c6238e6c5475399f70"
   },
   {
-   "path": "assets/sidepanel-BP2Uf15L.css",
-   "sha256": "a00af95f4707f5dd1821a318eaab4a158045b224e95bc90552d2cdf91aeb79d6"
+   "path": "assets/sidepanel-DUdIv3TX.css",
+   "sha256": "847416954cf627c249c9f4faafb7d753c43c4f3d33859b4b7dd1ffe2a5f1fd7d"
   },
   {
    "path": "background.js",
-   "sha256": "8e14472d30524257ba3084e053352d55c33775808ffcd6468d775f1dda696c00"
+   "sha256": "98c9d32b1f0cc2e31475b219cc900ddf5f3bba7946cc7c872f88a929db61c44a"
   },
   {
-   "path": "chunks/sidepanel-BIXGrZnM.js",
-   "sha256": "db2a5939855ade0db2ae8d65441b6691f39ba285cef20dc5fa10d54a7aaae2c1"
+   "path": "chunks/sidepanel-YNeflhBb.js",
+   "sha256": "ef890bfeec5b497aafc50793b5ea38f1d8a1984db4798c3d2b6447364796ee98"
   },
   {
    "path": "content-scripts/meet.js",
-   "sha256": "696e2560605a440720964675306a6c84ff619664a4db5665ad57c7b34878b4c9"
+   "sha256": "df7b78aedb17cc3ffb31d77a96a87b41be13deabef0e818915b66edfc33ac195"
   },
   {
    "path": "content-scripts/selection.js",
-   "sha256": "fe9a0f5ec4e449ae99f6bcd67af5a48b6206eb280c8c933dddac18337b12ea32"
+   "sha256": "68e6842b61ad6c183472f1a48c64f2710d3afd1c3affad886ce9207509229095"
   },
   {
    "path": "icon-off/16.png",
@@ -73,11 +81,11 @@
   },
   {
    "path": "manifest.json",
-   "sha256": "7eaeb20add613f34d7e693f03cd7504d53a454437ac5159f538277f9adcb4206"
+   "sha256": "d7e6071db0e251deacbe1a717ca97e51fe396e326b88538900b7ec4e4f9c9c69"
   },
   {
    "path": "sidepanel.html",
-   "sha256": "0400bce213f0c5452247e164f5a35377d9cd48c49a62f85c0bc192598e43d594"
+   "sha256": "6d4f38b2945e46c636d94db61ab700cdd626f92203d36cc6ff1794efdc1fd48a"
   }
  ]
 }
