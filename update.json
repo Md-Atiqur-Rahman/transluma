@@ -1,7 +1,7 @@
 {
  "v": 1,
- "version": "0.1.396",
- "built": "2026-12-29T21:15:33.337Z",
+ "version": "0.1.399",
+ "built": "2026-12-29T21:31:40.596Z",
  "files": [
   {
    "path": "assets/know-Cv005Sln.mp3",
@@ -41,7 +41,7 @@
   },
   {
    "path": "content-scripts/selection.js",
-   "sha256": "29e621083dc3d0b59fa8a089d379709f37dde8acaab9ba50c6d6cab89a3a2c64"
+   "sha256": "a5ad1180c546e83391241378e18a09988f62577a350a3d9c31803c14d1b17c0e"
   },
   {
    "path": "icon-off/16.png",
@@ -81,7 +81,7 @@
   },
   {
    "path": "manifest.json",
-   "sha256": "0a4ef2f5bdc740280840d4b0bb7ee4481956c87cdc53f2b5b8c0da561f3a51b9"
+   "sha256": "c4138e793c180a9fff68180ba428f39d1de8b27cff23a02f7777cb61a5f8d74d"
   },
   {
    "path": "sidepanel.html",
