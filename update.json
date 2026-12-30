@@ -1,7 +1,7 @@
 {
  "v": 1,
- "version": "0.1.410",
- "built": "2026-12-30T09:29:22.108Z",
+ "version": "0.1.418",
+ "built": "2026-12-30T10:30:48.042Z",
  "files": [
   {
    "path": "assets/know-Cv005Sln.mp3",
@@ -29,11 +29,11 @@
   },
   {
    "path": "background.js",
-   "sha256": "67992d09fd2b0a0fd672254892ec566d952ea47b295085e6b122cd85359c78f5"
+   "sha256": "5cea0440bc716ec8a57202ad9d867e92e8d0e9b04f783db2d3894800614c14f0"
   },
   {
-   "path": "chunks/sidepanel-CJoeeJG0.js",
-   "sha256": "d2f0cf75ddcf920baa91f4b791c78351a74b0b94db75a587b42a604ab32448a4"
+   "path": "chunks/sidepanel-lABFI6-6.js",
+   "sha256": "b1cfd4567fe30fdbbf6ccb352bf9a25e715be344358a4067407c7b7af3338745"
   },
   {
    "path": "content-scripts/meet.js",
@@ -41,7 +41,7 @@
   },
   {
    "path": "content-scripts/selection.js",
-   "sha256": "8d537444b16faab1da4f5725556b2ef36fde2cb538a0b364a455e54f8f4328db"
+   "sha256": "9f99761941a14e3027cd7e27d2bb416b3db6bab825200e643c71cf2984a819f5"
   },
   {
    "path": "icon-off/16.png",
@@ -81,11 +81,11 @@
   },
   {
    "path": "manifest.json",
-   "sha256": "d9c83e1d0c6aaf48d244efff430b9bfb4e1bd1dde1fd80e8533b764a4f805fde"
+   "sha256": "85c91a8085d3c71798b306f524cb8a8d372a69b3502a1a1c156fcc4f512ba5bb"
   },
   {
    "path": "sidepanel.html",
-   "sha256": "135acf8012a1b264bb9244c2dcf1318a50d5c7731dcbca1223ad9e5757596c85"
+   "sha256": "aef21ddc75cc5ed7d09d56fc8bf003c4ac78bff57ba1ad1f8b80907f3ba74a20"
   }
  ]
 }
