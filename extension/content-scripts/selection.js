@@ -32,9 +32,9 @@ button.spl.spl { display: inline-flex; align-items: center; flex: none; gap: 5px
 button.spl.spl:hover { background: var(--spl-over, #e4dbfd); }
 .spl-box { display: grid; place-items: center; flex: none; box-sizing: border-box; width: 16px; height: 16px; border: 2px solid #8f86a8; border-radius: 5px; background: #fff; color: transparent; }
 .spl-box svg { display: block; width: 11px; height: 11px; }
-[aria-pressed=true] > .spl-box, [aria-checked=true] > .spl-box { border-color: #4d9400; background: #87ff00; color: #1c1530; }
+[aria-pressed=true] > .spl-box, [aria-checked=true] > .spl-box { border-color: #7c3aed; background: #7c3aed; color: #fff; }
 .word.gap { background: var(--spl-gap, #fee2e2); color: var(--spl-gapink, #b91c1c); font-weight: 700; }
-.word.spell { border-radius: 5px 5px 0 0; box-shadow: inset 0 -4px 0 #87ff00; font-weight: 700; }
+.word.spell { border-radius: 5px 5px 0 0; box-shadow: inset 0 -4px 0 var(--spl-mark, #7c3aed); font-weight: 700; }
 .spl-menu { position: absolute; z-index: 3; padding: 5px; border-radius: 12px; background: var(--spl-bg, #fff); box-shadow: 0 0 0 1px rgba(76,29,149,.15), 0 5px 20px rgba(28,21,48,.35); }
 .spl-menu button { display: flex; align-items: center; gap: 9px; width: 100%; min-height: 36px; margin: 0; padding: 0 14px 0 9px; border: 0; border-radius: 8px; background: none; color: var(--spl-ink, #1c1530); font: 600 14px system-ui, sans-serif; white-space: nowrap; cursor: pointer; }
 .spl-menu button:hover:enabled { background: var(--spl-over, #f1ebff); }
